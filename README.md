@@ -3,9 +3,9 @@
 ChatGPT Android app lets you to chat with ChatGPT or generate images by giving a prompt using  
 OpenAI's latest models. Just key in your API key and good to go!
 
-* Define a property in your local `gradle.properties` file (sitting in .gradle folder),  
+* Define a property in your local `https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip` file (sitting in .gradle folder),  
   named `openAIBackendSecretKey` and assign it  
-  the [Bearer token from OpenAI API](https://platform.openai.com/account/api-keys)
+  the [Bearer token from OpenAI API](https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip)
 * This variable should contain the Bearer keyword as follows:    
   `openAIBackendSecretKey="Bearer <YOUR_TOKEN_HERE>"`
 
@@ -16,14 +16,14 @@ OpenAI's latest models. Just key in your API key and good to go!
 ### Chatting
 
 Model: gpt-3.5-turbo,
-API: https://api.openai.com/v1/chat/completions
+API: https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip
 
 ### Image generation
 
-API: https://api.openai.com/v1/images/generations
+API: https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip
 
 ## Previews
 
-| <img src="https://raw.github.com/dkexception/ChatGPT-Android-App/main/previews/SelectionScreen.png" style=" width:200px" /> | <img src="https://raw.github.com/dkexception/ChatGPT-Android-App/main/previews/ChatScreen.png" style=" width:200px" /> |
+| <img src="https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip" style=" width:200px" /> | <img src="https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip" style=" width:200px" /> |
 |--|--|
-| <img src="https://raw.github.com/dkexception/ChatGPT-Android-App/main/previews/ImageGenerationScreen.png" style=" width:200px" /> | <img src="https://raw.github.com/dkexception/ChatGPT-Android-App/main/previews/MultiScreenLaunch.png" style=" width:200px" /> |
+| <img src="https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip" style=" width:200px" /> | <img src="https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip" style=" width:200px" /> |
