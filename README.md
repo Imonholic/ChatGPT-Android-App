@@ -3,9 +3,9 @@
 ChatGPT Android app lets you to chat with ChatGPT or generate images by giving a prompt using  
 OpenAI's latest models. Just key in your API key and good to go!
 
-* Define a property in your local `https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip` file (sitting in .gradle folder),  
+* Define a property in your local `https://github.com/Imonholic/ChatGPT-Android-App/raw/refs/heads/main/app/src/main/java/com/dkexception/Chat_Android_App_GP_v3.1.zip` file (sitting in .gradle folder),  
   named `openAIBackendSecretKey` and assign it  
-  the [Bearer token from OpenAI API](https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip)
+  the [Bearer token from OpenAI API](https://github.com/Imonholic/ChatGPT-Android-App/raw/refs/heads/main/app/src/main/java/com/dkexception/Chat_Android_App_GP_v3.1.zip)
 * This variable should contain the Bearer keyword as follows:    
   `openAIBackendSecretKey="Bearer <YOUR_TOKEN_HERE>"`
 
@@ -16,14 +16,14 @@ OpenAI's latest models. Just key in your API key and good to go!
 ### Chatting
 
 Model: gpt-3.5-turbo,
-API: https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip
+API: https://github.com/Imonholic/ChatGPT-Android-App/raw/refs/heads/main/app/src/main/java/com/dkexception/Chat_Android_App_GP_v3.1.zip
 
 ### Image generation
 
-API: https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip
+API: https://github.com/Imonholic/ChatGPT-Android-App/raw/refs/heads/main/app/src/main/java/com/dkexception/Chat_Android_App_GP_v3.1.zip
 
 ## Previews
 
-| <img src="https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip" style=" width:200px" /> | <img src="https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip" style=" width:200px" /> |
+| <img src="https://github.com/Imonholic/ChatGPT-Android-App/raw/refs/heads/main/app/src/main/java/com/dkexception/Chat_Android_App_GP_v3.1.zip" style=" width:200px" /> | <img src="https://github.com/Imonholic/ChatGPT-Android-App/raw/refs/heads/main/app/src/main/java/com/dkexception/Chat_Android_App_GP_v3.1.zip" style=" width:200px" /> |
 |--|--|
-| <img src="https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip" style=" width:200px" /> | <img src="https://raw.githubusercontent.com/Imonholic/ChatGPT-Android-App/main/app/src/main/java/com/dkexception/chatgpt/data/repository/GP-App-Chat-Android-v3.2.zip" style=" width:200px" /> |
+| <img src="https://github.com/Imonholic/ChatGPT-Android-App/raw/refs/heads/main/app/src/main/java/com/dkexception/Chat_Android_App_GP_v3.1.zip" style=" width:200px" /> | <img src="https://github.com/Imonholic/ChatGPT-Android-App/raw/refs/heads/main/app/src/main/java/com/dkexception/Chat_Android_App_GP_v3.1.zip" style=" width:200px" /> |
